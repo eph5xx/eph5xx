@@ -14,3 +14,4 @@ I'm building my own projects full-time for now. Still happy to talk about buildi
 - 🎙️ [Touchless](https://github.com/eph5xx/touchless) — macOS voice-to-text app, plugin-friendly
 - 🔎 [Biviu](https://biviu.com) — web research engine that finds, enriches and ranks any entities
 - 🗺️ [Biviu Maps](https://biviu.com/maps) — world map that scores and colors every country on any factor you type
+- ✍️ [WorthShare](https://github.com/eph5xx/worthshare) — agent skills that turn your coding-agent sessions into X and LinkedIn posts
